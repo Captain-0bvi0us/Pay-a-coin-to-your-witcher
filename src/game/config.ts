@@ -5,7 +5,7 @@ export const gameConfig = {
   trackLength: 4,
   initialStepIntervalMs: 900,
   minStepIntervalMs: 320,
-  speedUpEveryPoints: 10,
+  speedUpEveryPoints: 20,
   stepIntervalShrinkMs: 70,
   spawnEverySteps: 2,
   initialStepsUntilSpawn: 1,

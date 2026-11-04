@@ -9,7 +9,7 @@ type DeviceProps = {
 export const Device = ({ children }: DeviceProps) => {
   return (
     <section className={style.device}>
-      <p className={style.brand}>Электроника</p>
+      <p className={style.brand}>Алхимия ИМ-02</p>
       <div className={style.screen}>{children}</div>
     </section>
   );

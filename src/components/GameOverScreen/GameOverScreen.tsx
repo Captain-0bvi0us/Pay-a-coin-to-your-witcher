@@ -12,7 +12,7 @@ export const GameOverScreen = ({ score, onRestart, onMenu }: GameOverScreenProps
   return (
     <Device>
       <section className={style.panel}>
-        <h1 className={style.title}>Проигрыш</h1>
+        <h1 className={style.title}>Охота окончена</h1>
         <p className={style.score}>Итоговый счёт: {score}</p>
         <div className={style.actions}>
           <button className={style.again} type="button" onClick={onRestart}>

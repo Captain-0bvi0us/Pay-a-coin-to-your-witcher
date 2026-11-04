@@ -333,7 +333,7 @@ export const GameScreen = ({ onLose }: GameScreenProps) => {
           {control('bottomRight')}
         </div>
       </div>
-      <p className={style.caption}>Q и A — корзина слева вверху и внизу, E и D — справа.</p>
+      <p className={style.caption}>Используйте клавиши Q, A, E, D для управления корзиной</p>
     </Device>
   );
 };
