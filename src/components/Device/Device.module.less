@@ -1,0 +1,41 @@
+.device {
+  width: min(960px, 100%);
+  box-sizing: border-box;
+  padding: 8px;
+  border: 16px solid transparent;
+  border-image-source: url('../../assets/images/bezel.png');
+  border-image-slice: 16;
+  border-image-width: 16px;
+  border-image-repeat: stretch;
+  background: #14110e;
+  image-rendering: pixelated;
+}
+
+.brand {
+  margin: 0 0 6px;
+  text-align: center;
+  letter-spacing: 0.32em;
+  font-size: 11px;
+  color: #d9c7a2;
+}
+
+.screen {
+  padding: 12px;
+  background-color: #102033;
+  background-image: url('../../assets/images/background.png');
+  background-position: center;
+  background-size: cover;
+  color: #f6f1e4;
+  image-rendering: pixelated;
+}
+
+@media (max-width: 560px) {
+  .device {
+    padding: 4px;
+    border-image-width: 10px;
+  }
+
+  .screen {
+    padding: 8px;
+  }
+}
